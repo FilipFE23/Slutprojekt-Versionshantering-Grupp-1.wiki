@@ -12,6 +12,10 @@
 ### Filip: 
 * Fixade funktioner för att effektivt lägga till och ta bort klasser från element.
 * Fixade funktionaliteten åt navbaren. 
+### Abdulla:
+* Skapade register och loginchecker funktionen i fetch.js.
+* Fixade eventListeners i main.js för (loginSwitcher,registerSwitcher,loginForm och registerForm) samt skapade funktioner åt de.
+* Fixade med databasen och URL hantering osv.
 
 ## Design:
 
