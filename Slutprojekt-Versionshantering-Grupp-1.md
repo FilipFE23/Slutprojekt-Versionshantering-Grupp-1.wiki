@@ -2,14 +2,22 @@
 
 ## HTML:
 ### Filip:
+* Fixade majoriteten av HTML
 
 ## CSS:
 ### Filip:
+* Fixade darkmode
 
 ## Javascript:
-### Filip:
+### Filip: 
+* Fixade funktioner för att effektivt lägga till och ta bort klasser från element.
+* Fixade funktionaliteten åt navbaren. 
 
 ## Design:
+
+## Övrigt:
+### Filip:
+* Var projektledare, fixade med repot och delegerade uppgifter.
 
 ## Externa Features:
 * Scroll funktion från Jesper
