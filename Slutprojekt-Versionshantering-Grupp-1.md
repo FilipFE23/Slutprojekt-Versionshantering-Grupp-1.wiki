@@ -43,7 +43,7 @@ Alla var delaktiga i första design processen.
 * Hade överseende över alla pull requests.
 * Gjorde en tidsplan för hela projektet.
 ### Yasir:
-* Fixade alla ikoner för hemsidan.
+* Fixade alla ikoner och favicon för hemsidan.
 * Kommunicerade med andra grupper om features.
 
 ## Externa Features:
