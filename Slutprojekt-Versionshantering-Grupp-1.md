@@ -28,6 +28,7 @@
 * Skapade register och loginchecker funktionen i fetch.js.
 * Fixade eventListeners i main.js för (loginSwitcher, registerSwitcher, loginForm och registerForm) samt skapade funktioner åt de.
 * Fixade med databasen och URL hantering osv.
+* Gjorde delete message on logout funktionen.
 ### Yasir:
 * Fixade fetch till message board.
 * Javascript till hamburgermeny.
@@ -59,3 +60,4 @@ Alla var delaktiga i första design processen.
 * Confirm password från Alrik
 * Mute funktion till message board från Annelie
 * Hover funktion på knappar och det står "Elite spy" när man skickar ett meddelande när klockan är 13:37 från Angelica
+* Tack meddelande på contact form från Kamy
