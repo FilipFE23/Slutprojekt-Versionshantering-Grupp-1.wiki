@@ -28,3 +28,4 @@
 * Display messages funktion från Ton
 * Ljud på knappen från Johanna
 * Confirm password från Alrik
+* Mute funktion till message board från Annelie
