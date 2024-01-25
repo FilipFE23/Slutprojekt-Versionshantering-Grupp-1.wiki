@@ -17,6 +17,8 @@
 * Fixade hamburgermeny.
 * Hjälpte till på message board sidan.
 * Gjorde CSS på about us och home.
+### Javad:
+* Fixade majoriteten av CSS på sidan som användes av de andra medlemmarna.
 
 ## Javascript:
 ### Filip: 
@@ -29,6 +31,8 @@
 ### Yasir:
 * Fixade fetch till message board.
 * Javascript till hamburgermeny.
+### Javad:
+* Fixade responsivitet till footer position.
 
 ## Design:
 Alla var delaktiga i första design processen.
@@ -45,6 +49,8 @@ Alla var delaktiga i första design processen.
 ### Yasir:
 * Fixade alla ikoner och favicon för hemsidan.
 * Kommunicerade med andra grupper om features.
+### Javad:
+* CSS ansvarig för projektet.
 
 ## Externa Features:
 * Scroll funktion från Jesper
