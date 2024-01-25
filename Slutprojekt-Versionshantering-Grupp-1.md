@@ -58,3 +58,4 @@ Alla var delaktiga i första design processen.
 * Ljud på knappen från Johanna
 * Confirm password från Alrik
 * Mute funktion till message board från Annelie
+* Hover funktion på knappar och det står "Elite spy" när man skickar ett meddelande när klockan är 13:37 från Angelica
