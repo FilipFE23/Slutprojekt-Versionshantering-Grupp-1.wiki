@@ -2,11 +2,21 @@
 
 ## HTML:
 ### Filip:
-* Fixade majoriteten av HTML
+* Fixade en generell mall åt HTML sidan.
+* Fixade contact sidan.
+### Yasir:
+* Fixade home, message board och about us sidan.
+* Hamburgar menyn.
 
 ## CSS:
 ### Filip:
-* Fixade darkmode
+* Fixade darkmode på alla sidor.
+* Hjälpte till på message board sidan.
+* Fixade contact.
+### Yasir:
+* Fixade hamburgermeny.
+* Hjälpte till på message board sidan.
+* Gjorde CSS på about us och home.
 
 ## Javascript:
 ### Filip: 
@@ -16,12 +26,25 @@
 * Skapade register och loginchecker funktionen i fetch.js.
 * Fixade eventListeners i main.js för (loginSwitcher, registerSwitcher, loginForm och registerForm) samt skapade funktioner åt de.
 * Fixade med databasen och URL hantering osv.
+### Yasir:
+* Fixade fetch till message board.
+* Javascript till hamburgermeny.
 
 ## Design:
+Alla var delaktiga i första design processen.
+### Yasir:
+* Fixade grafiska profilen för projektet.
+* Fixade prototypen i Figma.
 
 ## Övrigt:
 ### Filip:
-* Var projektledare, fixade med repot och delegerade uppgifter.
+* Var projektledare.
+* Hade ansvar för repot och delegerade uppgifter.
+* Hade överseende över alla pull requests.
+* Gjorde en tidsplan för hela projektet.
+### Yasir:
+* Fixade alla ikoner för hemsidan.
+* Kommunicerade med andra grupper om features.
 
 ## Externa Features:
 * Scroll funktion från Jesper
