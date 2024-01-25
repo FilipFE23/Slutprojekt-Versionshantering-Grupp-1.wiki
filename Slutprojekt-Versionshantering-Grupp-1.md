@@ -56,6 +56,7 @@ Alla var delaktiga i första design processen.
 ## Skisser/Wireframe:
 https://www.figma.com/file/ug1I6DrjDgIjOht6CcOBf0/spychatt?type=design&node-id=0-1&mode=design&t=yqYRpntzfca0b6Xr-0
 ![Skiss 1](https://github.com/FilipFE23/Slutprojekt-Versionshantering-Grupp-1/blob/main/Images/Skiss%201.jpg)
+![Skiss 2](https://github.com/FilipFE23/Slutprojekt-Versionshantering-Grupp-1/blob/main/Images/Skiss%202.jpg)
 
 ## Externa Features:
 * Scroll funktion från Jesper
