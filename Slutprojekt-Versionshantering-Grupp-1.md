@@ -56,6 +56,8 @@ Alla var delaktiga i första design processen.
 ## Skisser/Wireframe:
 https://www.figma.com/file/ug1I6DrjDgIjOht6CcOBf0/spychatt?type=design&node-id=0-1&mode=design&t=yqYRpntzfca0b6Xr-0 
 
+![](file:///Users/filip/Desktop/Skiss%201.jpg)
+
 ## Externa Features:
 * Scroll funktion från Jesper
 * Display messages funktion från Ton
