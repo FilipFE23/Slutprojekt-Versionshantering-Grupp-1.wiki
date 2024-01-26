@@ -66,3 +66,4 @@ https://www.figma.com/file/ug1I6DrjDgIjOht6CcOBf0/spychatt?type=design&node-id=0
 * Mute funktion till message board från Annelie
 * Hover funktion på knappar och det står "Elite spy" när man skickar ett meddelande när klockan är 13:37 från Angelica
 * Tack meddelande på contact form från Kamy
+* Pil upp på message board sidan från Melker
